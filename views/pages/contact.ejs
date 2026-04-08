@@ -1,0 +1,39 @@
+<section class="page-banner py-5">
+  <div class="container text-center">
+    <h1 class="fw-bold">Contacto</h1>
+    <p class="text-secondary mb-0">Déjanos un mensaje desde este formulario dinámico.</p>
+  </div>
+</section>
+
+<section class="py-5">
+  <div class="container">
+    <div class="contact-card mx-auto">
+      <% if (success) { %>
+        <div class="alert alert-success">
+          Mensaje enviado correctamente. Gracias, <strong><%= formData.name %></strong>.
+        </div>
+      <% } %>
+
+      <form action="/contact" method="POST" class="row g-3">
+        <div class="col-md-6">
+          <label for="name" class="form-label">Nombre</label>
+          <input type="text" class="form-control" id="name" name="name" required>
+        </div>
+
+        <div class="col-md-6">
+          <label for="email" class="form-label">Correo electrónico</label>
+          <input type="email" class="form-control" id="email" name="email" required>
+        </div>
+
+        <div class="col-12">
+          <label for="message" class="form-label">Mensaje</label>
+          <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+        </div>
+
+        <div class="col-12">
+          <button type="submit" class="btn btn-primary btn-lg">Enviar mensaje</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>

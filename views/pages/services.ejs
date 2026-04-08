@@ -1,0 +1,21 @@
+<section class="page-banner py-5">
+  <div class="container text-center">
+    <h1 class="fw-bold">Nuestros servicios</h1>
+    <p class="text-secondary mb-0">Soluciones digitales pensadas para marcas y proyectos modernos.</p>
+  </div>
+</section>
+
+<section class="py-5">
+  <div class="container">
+    <div class="row g-4">
+      <% services.forEach(service => { %>
+        <div class="col-md-4">
+          <div class="service-card h-100">
+            <h4><%= service.title %></h4>
+            <p><%= service.description %></p>
+          </div>
+        </div>
+      <% }) %>
+    </div>
+  </div>
+</section>
